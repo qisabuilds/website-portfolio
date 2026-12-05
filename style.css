@@ -55,14 +55,14 @@ a{
     opacity: 1;
 }
 .box-one{
-    background: url(/image/cubes\ funny.jpg);
+    background: url("image/cubes funny.jpg");
         background-position: center;
     background-size: cover;
 
 
 }
 .box-two{
-    background: url(/image/purple\ swirly.jpg);
+    background: url("image/purple swirly.jpg");
     background-position: center;
     background-size: cover;
     
