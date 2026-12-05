@@ -54,19 +54,18 @@ a{
     5px 5px 10px rgb(245, 234, 247);
     opacity: 1;
 }
-.box-one{
-    background: url("image/cubes funny.jpg");
-        background-position: center;
-    background-size: cover;
-
-
+.box-one {
+  background-image: url("image/cubes%20funny.jpg");
+  background-size: cover;
+  background-position: center;
 }
-.box-two{
-    background: url("image/purple swirly.jpg");
-    background-position: center;
-    background-size: cover;
-    
+
+.box-two {
+  background-image: url("image/purple%20swirly.jpg");
+  background-size: cover;
+  background-position: center;
 }
+
 .box-link::after{
   content: "";
   position: absolute;
