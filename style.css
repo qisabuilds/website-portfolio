@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --primary-background: #cdb3d5;
+  --color: #fcedf3;
+  --primary-gradient: radial-gradient(
+    circle,
+    rgb(238, 174, 202) 0%,
+    rgba(148, 187, 233, 1) 100%
+  );
+}
+
+body {
+  /* fall back for old browsers */
+  background-color: var(--primary-background);
+  /* Apply gradient */
+  background: var(--primary-gradient);
+  min-height: 100vh;
+}
+#wrapper {
+  display: block;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  text-decoration: none;
+  margin: auto;
+}
+a{
+  display: block;
+}
+.box {
+  display: flex;
+  position: relative;
+  height: 300px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto 2rem auto;
+  border-radius: 1.5rem;
+  opacity: 0.5;
+  transition: 
+  box-shadow 2s cubic-bezier(0.25, 1, 0.5, 1),
+  opacity 2s cubic-bezier(0.25, 1, 0.5, 1);
+      margin-block-end: 1rem;
+
+}
+.box:hover {
+  box-shadow:
+    -5px -5px 10px rgb(72, 84, 101),
+    5px 5px 10px rgb(245, 234, 247);
+    opacity: 1;
+}
+.box-one{
+    background: url(/image/cubes\ funny.jpg);
+        background-position: center;
+    background-size: cover;
+
+
+}
+.box-two{
+    background: url(/image/purple\ swirly.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+.box-link::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+@media (min-width:768px) {
+  #wrapper{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0 4rem;
+    gap: 4rem;
+  }
+  .box{
+width:45vw ;  
+max-width: 600px;
+height: 250px;
+margin: 0;
+}
+}
